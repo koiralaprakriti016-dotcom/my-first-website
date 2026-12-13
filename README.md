@@ -11,3 +11,6 @@ This project is a multi-page beginner website developed to practice front-end we
 ## Student Details
 - Name: Prakriti Koirala
 - Roll Number: [34]
+
+## Live Site
+- https://koiralaprakriti016-dotcom.github.io/my-first-website/
